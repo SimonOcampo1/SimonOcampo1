@@ -73,6 +73,15 @@ I also do independent research in philosophy of religion and analytic theology, 
 <sub>Private multi-group memory archive: member directory, shared timeline, media gallery and long-form stories. React 19 + Appwrite.</sub>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://bayesian-app.vercel.app"><b>statera</b></a><br>
+<sub>A Bayesian balance for serious disagreements: rival hypotheses weighed with Bayes' theorem, every prior and likelihood justified in writing. Sealed reveal mode, sensitivity, offline PWA.</sub><br>
+<sub><a href="https://github.com/SimonOcampo1/bayesian-app">code</a></sub>
+</td>
+<td width="50%" valign="top">
+</td>
+</tr>
 </table>
 
 ### Earlier work
