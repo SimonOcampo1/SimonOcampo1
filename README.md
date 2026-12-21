@@ -19,7 +19,7 @@
   <a href="#how-i-work">How I work</a>
 </p>
 
-Systems analyst and full stack developer, studying Systems Engineering at UTN FRLP in La Plata, Argentina. I work on scalable web architectures and on software that stays usable for people the default interface leaves out.
+Systems engineer and full stack developer from La Plata, Argentina. I work on scalable web architectures, on agentic workflows, and on software that stays usable for people the default interface leaves out.
 
 I also do independent research in philosophy of religion and analytic theology, published in international journals.
 
